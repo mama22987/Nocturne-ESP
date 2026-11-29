@@ -112,9 +112,9 @@ embarqués et de la cybersécurité.
 ![Modules](images/Modules.jpg)
 
 ### Tests de fonctionnement
-![Tests](images/Test.png)
-![Tests2](images/Test1.png)
-![Tests3](images/Test2.png)
+![Tests](images/Test.jpg)
+![Tests2](images/Test1.jpg)
+![Tests3](images/Test2.jpg)
 
 
 ## Cadre d'utilisation
