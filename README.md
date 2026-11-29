@@ -76,6 +76,36 @@ embarqués et de la cybersécurité.
 - Débogage matériel et logiciel
 - Prototypage électronique
 
+## Documentation technique
+
+- [Documentation générale](docs/documentation-technique.md)
+- [Liste du matériel](docs/materiel.md)
+- [Branchements électroniques](docs/branchements.md)
+- [Tests réalisés](docs/tests.md)
+
+## Schémas électroniques
+
+### Architecture générale
+
+![Architecture générale](schematics/schema_general.svg)
+
+### Schémas détaillés
+
+- [Module radio CC1101](schematics/schema_esp32_cc1101.svg)
+- [Module RFID MFRC522](schematics/schema_esp32_rc522.svg)
+- [Récepteur infrarouge](schematics/schema_esp32_ir.svg)
+- [Émetteur infrarouge](schematics/schema_esp32_ir_receveur.svg)
+- [Bouton externe](schematics/boutton_externe.svg)
+
+## Code source
+
+- [Firmware Arduino C/C++](firmwares/MonFlipper.ino)
+
+## Aperçu du prototype
+
+Les photographies du prototype seront ajoutées
+prochainement.
+
 ## Cadre d'utilisation
 
 Ce projet est destiné à l'apprentissage,
