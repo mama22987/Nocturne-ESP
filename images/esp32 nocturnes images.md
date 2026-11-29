@@ -1,11 +1,6 @@
-
 ## Aperçu du prototype
 
-### Montage électronique
-![Prototype](images/prototype.jpg)
+Photographies du montage et démonstrations des
+fonctionnalités à venir.
 
-### Modules et branchements
-![Modules](images/modules.jpg)
-
-### Tests de fonctionnement
-![Tests](images/tests.png)
+Le prototype est actuellement en développement.
