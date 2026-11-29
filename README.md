@@ -96,6 +96,7 @@ embarqués et de la cybersécurité.
 - [Récepteur infrarouge](schematics/schema_esp32_ir.svg)
 - [Émetteur infrarouge](schematics/schema_esp32_ir_receveur.svg)
 - [Bouton externe](schematics/boutton_externe.svg)
+- [écran OLED](schematics/schéma_OLED_SSD1306.svg)
 
 ## Code source
 
