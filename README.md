@@ -102,10 +102,20 @@ embarqués et de la cybersécurité.
 
 - [Firmware Arduino C/C++](firmwares/MonFlipper.ino)
 
+
 ## Aperçu du prototype
 
-Les photographies du prototype seront ajoutées
-prochainement.
+### Montage électronique
+![Prototype](images/prototype.jpg)
+
+### Modules et branchements
+![Modules](images/Modules.jpg)
+
+### Tests de fonctionnement
+![Tests](images/Test.png)
+![Tests2](images/Test1.png)
+![Tests3](images/Test2.png)
+
 
 ## Cadre d'utilisation
 
